@@ -1,0 +1,45 @@
+{
+  "article_doi": "10.6084/m9.figshare.26282872.v2",
+  "archive": {
+    "id": 49842210,
+    "name": "TF03_MATLAB.zip",
+    "size": 458430284,
+    "is_link_only": false,
+    "download_url": "https://ndownloader.figshare.com/files/49842210",
+    "supplied_md5": "112346bbe38d1d144d89ea021a033ac8",
+    "computed_md5": "112346bbe38d1d144d89ea021a033ac8",
+    "mimetype": "application/zip"
+  },
+  "members": [
+    {
+      "member": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_intact_seg_zoom00.mat",
+      "bytes": 15055165,
+      "sha256": "542264cd700c4c4fb1162c23602895a2b1ea8b7f50ebadc3165a469c28789aac",
+      "crc32": "87069176"
+    },
+    {
+      "member": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_intact_seg_zoom30.mat",
+      "bytes": 14906886,
+      "sha256": "96891b9a33bb822d47e6971141e1d889e0d66b476e2d95cb40cfd0ded76abfa9",
+      "crc32": "f27ec861"
+    },
+    {
+      "member": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_prosthesis_seg_zoom00.mat",
+      "bytes": 15066410,
+      "sha256": "4457768b12df93e7d2d416dd711f2cc6a56c75c51063d722319b1a3a9b2bb3fd",
+      "crc32": "6bcce31e"
+    },
+    {
+      "member": "TF03_MATLAB/TF03_processing.m",
+      "bytes": 10830,
+      "sha256": "14d6b01028e48ab7a75d97e9d0f2c3e3800cb88fc91f7f6e243163e957fc5dc4",
+      "crc32": "ab853019"
+    },
+    {
+      "member": "TF03_MATLAB/TF03_subjectinfo.mat",
+      "bytes": 1057,
+      "sha256": "a2d36700ada29d666d9f6840fff4968905a04c176f6b802605d17e901aba5e09",
+      "crc32": "89a429b3"
+    }
+  ]
+}

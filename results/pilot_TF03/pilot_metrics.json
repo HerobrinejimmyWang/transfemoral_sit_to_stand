@@ -1,0 +1,177 @@
+{
+  "subject": "TF03",
+  "source_doi": "10.6084/m9.figshare.26282872.v2",
+  "source_file": "TF03_STS_01_intact_seg_zoom00.mat",
+  "segmentation": "intact-side, zoom00 (no padding)",
+  "normalization_note": "No mass renormalization. GRF scale is unresolved against the paper; use only dimensionless within-sample foot-force shares. Moments/powers retain author Nm/kg and W/kg labels.",
+  "metadata_discrepancy": "MAT subject_info.weight_kg is 92; paper Table 1 gives 88.64 kg. Absolute re-scaling is not attempted.",
+  "tasks": {
+    "up": {
+      "repetitions": 6,
+      "hand_assisted_repetitions": [],
+      "valid_kinetic_repetitions": 6,
+      "descriptive": {
+        "duration_s": {
+          "n": 6,
+          "mean": 1.7024999999999995,
+          "sd": 0.07076369125476835,
+          "min": 1.6199999999999974,
+          "max": 1.7800000000000011
+        },
+        "mean_intact_foot_force_share_pct": {
+          "n": 6,
+          "mean": 82.428238832616,
+          "sd": 3.7415915115528136,
+          "min": 77.45707092756028,
+          "max": 87.70349808236533
+        },
+        "intact_knee_rom_deg": {
+          "n": 6,
+          "mean": 91.77917225301466,
+          "sd": 3.8332994146217048,
+          "min": 86.30302447979061,
+          "max": 95.59373573037148
+        },
+        "prosthesis_knee_rom_deg": {
+          "n": 6,
+          "mean": 94.32326935697762,
+          "sd": 0.9441706455018444,
+          "min": 93.00137561050312,
+          "max": 95.30783530974897
+        },
+        "peak_intact_knee_extension_moment_Nm_kg": {
+          "n": 6,
+          "mean": 1.6735930884273715,
+          "sd": 0.04040469906955603,
+          "min": 1.627314298112154,
+          "max": 1.7358443448380947
+        },
+        "intact_knee_positive_work_J_kg": {
+          "n": 6,
+          "mean": 1.3274670684559642,
+          "sd": 0.1212831295954004,
+          "min": 1.171276864013074,
+          "max": 1.4490996353672765
+        },
+        "intact_knee_negative_work_J_kg": {
+          "n": 6,
+          "mean": -0.039000650872090085,
+          "sd": 0.015213429115700791,
+          "min": -0.05477732157162689,
+          "max": -0.018921538206109874
+        }
+      },
+      "unassisted_mean_intact_foot_force_share_pct": {
+        "n": 6,
+        "mean": 82.428238832616,
+        "sd": 3.7415915115528136,
+        "min": 77.45707092756028,
+        "max": 87.70349808236533
+      }
+    },
+    "down": {
+      "repetitions": 5,
+      "hand_assisted_repetitions": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "valid_kinetic_repetitions": 1,
+      "descriptive": {
+        "duration_s": {
+          "n": 5,
+          "mean": 2.567,
+          "sd": 0.22911787359348626,
+          "min": 2.1899999999999977,
+          "max": 2.740000000000002
+        },
+        "mean_intact_foot_force_share_pct": {
+          "n": 5,
+          "mean": 66.3452012334783,
+          "sd": 7.50967802536805,
+          "min": 59.7004310691272,
+          "max": 78.01877666726111
+        },
+        "intact_knee_rom_deg": {
+          "n": 5,
+          "mean": 89.25785844893976,
+          "sd": 5.964916514455862,
+          "min": 79.24614039916217,
+          "max": 94.18685317457738
+        },
+        "prosthesis_knee_rom_deg": {
+          "n": 5,
+          "mean": 95.12913174708399,
+          "sd": 1.491727875661735,
+          "min": 93.30690110829437,
+          "max": 96.75655311456514
+        },
+        "peak_intact_knee_extension_moment_Nm_kg": {
+          "n": 1,
+          "mean": 1.4662836132226187,
+          "sd": null,
+          "min": 1.4662836132226187,
+          "max": 1.4662836132226187
+        },
+        "intact_knee_positive_work_J_kg": {
+          "n": 1,
+          "mean": 0.023207572136797916,
+          "sd": null,
+          "min": 0.023207572136797916,
+          "max": 0.023207572136797916
+        },
+        "intact_knee_negative_work_J_kg": {
+          "n": 1,
+          "mean": -1.0524402116367058,
+          "sd": null,
+          "min": -1.0524402116367058,
+          "max": -1.0524402116367058
+        }
+      },
+      "unassisted_mean_intact_foot_force_share_pct": {
+        "n": 1,
+        "mean": 59.7004310691272,
+        "sd": null,
+        "min": 59.7004310691272,
+        "max": 59.7004310691272
+      }
+    }
+  },
+  "alternative_segmentation": {
+    "up": {
+      "repetitions": 6,
+      "duration_s": {
+        "n": 6,
+        "mean": 1.6325000000000014,
+        "sd": 0.14197711083129044,
+        "min": 1.4450000000000003,
+        "max": 1.835000000000008
+      },
+      "mean_intact_foot_force_share_pct": {
+        "n": 6,
+        "mean": 83.74257607408376,
+        "sd": 2.501951875014027,
+        "min": 80.90492335967292,
+        "max": 87.51565453987541
+      }
+    },
+    "down": {
+      "repetitions": 5,
+      "duration_s": {
+        "n": 5,
+        "mean": 2.1310000000000002,
+        "sd": 0.3061331409697407,
+        "min": 1.6000000000000014,
+        "max": 2.3200000000000003
+      },
+      "mean_intact_foot_force_share_pct": {
+        "n": 5,
+        "mean": 71.01021643972562,
+        "sd": 5.518900984385208,
+        "min": 65.38294213576897,
+        "max": 79.62314570115117
+      }
+    }
+  }
+}

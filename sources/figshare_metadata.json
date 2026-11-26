@@ -1,0 +1,370 @@
+{
+  "files": [
+    {
+      "id": 49842192,
+      "name": "Single_subject_plots.m",
+      "size": 2165,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842192",
+      "supplied_md5": "32e67ac90e5ea93b4bb9fafaf160fa98",
+      "computed_md5": "32e67ac90e5ea93b4bb9fafaf160fa98",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 49842195,
+      "name": "Figures_zooms_segs_times.m",
+      "size": 10349,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842195",
+      "supplied_md5": "07c79cf4b7fe69f2dbee985d9b64d005",
+      "computed_md5": "07c79cf4b7fe69f2dbee985d9b64d005",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 49842198,
+      "name": "Example_remove_repetitions.m",
+      "size": 11663,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842198",
+      "supplied_md5": "7ad7f82d1a83b843e8c1d80a2f84d44b",
+      "computed_md5": "7ad7f82d1a83b843e8c1d80a2f84d44b",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 49842201,
+      "name": "functions_STS_DB.zip",
+      "size": 42332,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842201",
+      "supplied_md5": "24ebaf06b6ee553ad7ce7028309f99b0",
+      "computed_md5": "24ebaf06b6ee553ad7ce7028309f99b0",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842204,
+      "name": "Figures.zip",
+      "size": 84098979,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842204",
+      "supplied_md5": "d7692eb8a606ae21d139e043d388a830",
+      "computed_md5": "d7692eb8a606ae21d139e043d388a830",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842210,
+      "name": "TF03_MATLAB.zip",
+      "size": 458430284,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842210",
+      "supplied_md5": "112346bbe38d1d144d89ea021a033ac8",
+      "computed_md5": "112346bbe38d1d144d89ea021a033ac8",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842213,
+      "name": "TF06_MATLAB.zip",
+      "size": 507482435,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842213",
+      "supplied_md5": "457be8e918afb871d86795b21138315b",
+      "computed_md5": "457be8e918afb871d86795b21138315b",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842216,
+      "name": "TF05_MATLAB.zip",
+      "size": 570404781,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842216",
+      "supplied_md5": "d99bf902e0e2ea79e0dd93f74034dd20",
+      "computed_md5": "d99bf902e0e2ea79e0dd93f74034dd20",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842219,
+      "name": "TF04_MATLAB.zip",
+      "size": 658952819,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842219",
+      "supplied_md5": "edfd5f5704149483365f636f8aa37619",
+      "computed_md5": "edfd5f5704149483365f636f8aa37619",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842222,
+      "name": "TF01_MATLAB.zip",
+      "size": 711650813,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842222",
+      "supplied_md5": "f351d9548148bced33dc92f59945abe4",
+      "computed_md5": "f351d9548148bced33dc92f59945abe4",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842225,
+      "name": "TF07_MATLAB.zip",
+      "size": 782801948,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842225",
+      "supplied_md5": "d4578afaac6abd8231b4b8bfb371bf0a",
+      "computed_md5": "d4578afaac6abd8231b4b8bfb371bf0a",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842228,
+      "name": "TF09_MATLAB.zip",
+      "size": 814648665,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842228",
+      "supplied_md5": "796ff13872158ce6366cb90ac2c03646",
+      "computed_md5": "796ff13872158ce6366cb90ac2c03646",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842231,
+      "name": "TF02_MATLAB.zip",
+      "size": 897899512,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842231",
+      "supplied_md5": "dfc59352ec8f52441dd44c6d12ca4ab1",
+      "computed_md5": "dfc59352ec8f52441dd44c6d12ca4ab1",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842234,
+      "name": "V3D_STS.zip",
+      "size": 1307496545,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842234",
+      "supplied_md5": "a7abe11f61246eb498189dcc1a958558",
+      "computed_md5": "a7abe11f61246eb498189dcc1a958558",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842240,
+      "name": "ViconDB_STS.zip",
+      "size": 1840648652,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842240",
+      "supplied_md5": "c44dc37ba8a61763f12b2aeee8cf2c50",
+      "computed_md5": "c44dc37ba8a61763f12b2aeee8cf2c50",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 49842249,
+      "name": "Video_STS.zip",
+      "size": 2740076786,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/49842249",
+      "supplied_md5": "9f879594e312c8ecf07ae516ac27be9a",
+      "computed_md5": "9f879594e312c8ecf07ae516ac27be9a",
+      "mimetype": "application/zip"
+    }
+  ],
+  "folder_structure": {
+    "49842192": "MATLAB_STS",
+    "49842198": "MATLAB_STS",
+    "49842195": "MATLAB_STS",
+    "49842201": "MATLAB_STS",
+    "49842204": "MATLAB_STS",
+    "49842210": "MATLAB_STS",
+    "49842213": "MATLAB_STS",
+    "49842216": "MATLAB_STS",
+    "49842219": "MATLAB_STS",
+    "49842222": "MATLAB_STS",
+    "49842225": "MATLAB_STS",
+    "49842228": "MATLAB_STS",
+    "49842231": "MATLAB_STS",
+    "49842234": "",
+    "49842240": "",
+    "49842249": ""
+  },
+  "authors": [
+    {
+      "id": 19119316,
+      "full_name": "Grace Hunt",
+      "first_name": "Grace",
+      "last_name": "Hunt",
+      "is_active": true,
+      "url_name": "Grace_Hunt",
+      "orcid_id": "0000-0002-6815-0764"
+    },
+    {
+      "id": 19435094,
+      "full_name": "K. Bo Foreman",
+      "first_name": "K. Bo",
+      "last_name": "Foreman",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 7866996,
+      "full_name": "Tommaso Lenzi",
+      "first_name": "Tommaso",
+      "last_name": "Lenzi",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 9575376,
+      "full_name": "Lukas Gabert",
+      "first_name": "Lukas",
+      "last_name": "Gabert",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 19435096,
+      "full_name": "Colby Hansen",
+      "first_name": "Colby",
+      "last_name": "Hansen",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Transfemoral_amputees_stand-up_and_sit-down_with_their_prescribed_microprocessor_prosthesis_Full-body_motion_capture_and_intact-side_lower_limb_EMGs/26282872",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">An open biomechanical dataset of 9 above-knee amputees standing up and sitting down using their prescribed knee-ankle prostheses. Full-body 3D motion capture was performed. The dataset includes the data files and required files/functions from Vicon, Visual 3D, and MATLAB. Some subjects used their hands during some repetitions, and during these repetitions, the torque, power, and COP signals were replaced with NaN in the segmented files. Some subjects had issues with EMG artifacts during some repetitions, and during these repetitions, the specific EMG signals with artifacts were replaced with NaN. Several segmentation options are included - based on the intact-side and prosthesis-side; for stand-up, sit-down, and \"full\" (stand-up-sit-down); and various levels of \"zoom out\" from the initial segmentation to include part of the trial before and after the segmented movement. <br><br>The dataset has been used (in part) in two journal articles. The two related articles are linked.</p><p dir=\"ltr\"><br></p><p dir=\"ltr\">The dataset is extensively documented as a Data Descriptor which is currently under review. The Data Descriptor will be linked as soon as it is published.</p>",
+  "funding": "Lightweight Powered Prosthesis for Above-knee Amputees",
+  "funding_list": [
+    {
+      "id": 16859277,
+      "title": "Lightweight Powered Prosthesis for Above-knee Amputees",
+      "grant_code": "R01HD098154",
+      "funder_name": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+      "is_user_defined": 0,
+      "url": "https://app.dimensions.ai/details/grant/grant.8631678"
+    },
+    {
+      "id": 25894012,
+      "title": "NIOSH ERC T420H008414",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    },
+    {
+      "id": 25894015,
+      "title": "DOD W81XWH-21-10-037",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    },
+    {
+      "id": 25847782,
+      "title": "NSF 1925371",
+      "grant_code": "",
+      "funder_name": null,
+      "is_user_defined": 1
+    }
+  ],
+  "version": 2,
+  "status": "public",
+  "size": 11374658728,
+  "created_date": "2024-12-02T23:42:01Z",
+  "modified_date": "2024-12-02T23:42:01Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+    "transfemoral amputee population",
+    "sit-to-stand transfer",
+    "sit-to-stand transitions",
+    "biomechanics",
+    "motion capture",
+    "kinetics",
+    "kinematics",
+    "electromyography"
+  ],
+  "keywords": [
+    "transfemoral amputee population",
+    "sit-to-stand transfer",
+    "sit-to-stand transitions",
+    "biomechanics",
+    "motion capture",
+    "kinetics",
+    "kinematics",
+    "electromyography"
+  ],
+  "categories": [
+    {
+      "id": 27211,
+      "title": "Biomechanics",
+      "parent_id": 27208,
+      "path": "/27001/27208/27211",
+      "source_id": "420701",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 27028,
+      "title": "Prosthetics and orthotics",
+      "parent_id": 27004,
+      "path": "/27001/27004/27028",
+      "source_id": "420108",
+      "taxonomy_id": 100
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1186/s12984-023-01177-w",
+    "https://doi.org/10.1109/TNSRE.2022.3214806"
+  ],
+  "has_linked_file": false,
+  "citation": "Hunt, Grace; Foreman, K. Bo; Lenzi, Tommaso; Gabert, Lukas; Hansen, Colby (2024). Transfemoral amputees stand-up and sit-down with their prescribed microprocessor prostheses. Full-body motion capture and intact-side lower limb EMGs are included.. figshare. Dataset. https://doi.org/10.6084/m9.figshare.26282872.v2",
+  "related_materials": [
+    {
+      "id": 211599126,
+      "identifier": "10.1186/s12984-023-01177-w",
+      "title": "Can a powered knee-ankle prosthesis improve weight-bearing symmetry during stand-to-sit transitions in individuals with above-knee amputations?",
+      "relation": "IsDescribedBy",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1186/s12984-023-01177-w"
+    },
+    {
+      "id": 211599132,
+      "identifier": "10.1109/TNSRE.2022.3214806",
+      "title": "Effect of Increasing Assistance From a Powered Prosthesis on Weight-Bearing Symmetry, Effort, and Speed During Stand-Up in Individuals With Above-Knee Amputation",
+      "relation": "IsDescribedBy",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1109/TNSRE.2022.3214806"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 26282872,
+  "title": "Transfemoral amputees stand-up and sit-down with their prescribed microprocessor prostheses. Full-body motion capture and intact-side lower limb EMGs are included.",
+  "doi": "10.6084/m9.figshare.26282872.v2",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/26282872",
+  "published_date": "2024-12-02T23:42:01Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/26282872",
+  "url_public_api": "https://api.figshare.com/v2/articles/26282872",
+  "url_private_html": "https://figshare.com/account/articles/26282872",
+  "url_public_html": "https://figshare.com/articles/dataset/Transfemoral_amputees_stand-up_and_sit-down_with_their_prescribed_microprocessor_prosthesis_Full-body_motion_capture_and_intact-side_lower_limb_EMGs/26282872",
+  "timeline": {
+    "posted": "2024-12-02T23:42:01",
+    "firstOnline": "2024-12-02"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

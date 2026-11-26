@@ -1,0 +1,247 @@
+[
+  {
+    "name": "TF03_MATLAB/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d.txt",
+    "bytes": 78541114,
+    "compressed": 4405490
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_analog_filtered.txt",
+    "bytes": 33694310,
+    "compressed": 8339163
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_analog_raw.txt",
+    "bytes": 24865595,
+    "compressed": 7627218
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_anthropometrics.txt",
+    "bytes": 6557,
+    "compressed": 358
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_force_cofp_freemoment.txt",
+    "bytes": 42462196,
+    "compressed": 9517699
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_segment_positions.txt",
+    "bytes": 13688756,
+    "compressed": 3606806
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_target_filtered.txt",
+    "bytes": 26888050,
+    "compressed": 7458413
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/20211220_TF03_sts_01.c3d_target_raw.txt",
+    "bytes": 26887845,
+    "compressed": 7602293
+  },
+  {
+    "name": "TF03_MATLAB/TF03_01_raw/TF03_STS_01_raw.mat",
+    "bytes": 6648830,
+    "compressed": 6277565
+  },
+  {
+    "name": "TF03_MATLAB/TF03_02_secondary/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_02_secondary/TF03_STS_01_secondary.mat",
+    "bytes": 9945135,
+    "compressed": 9583179
+  },
+  {
+    "name": "TF03_MATLAB/TF03_03_filtered/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_03_filtered/TF03_STS_01_filtered.mat",
+    "bytes": 12882213,
+    "compressed": 12521147
+  },
+  {
+    "name": "TF03_MATLAB/TF03_04_start_stop_index/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_04_start_stop_index/TF03_index_intact_segmentation_zoom00.fig",
+    "bytes": 1292377,
+    "compressed": 1098813
+  },
+  {
+    "name": "TF03_MATLAB/TF03_04_start_stop_index/TF03_index_intact_segmentation_zoom00.mat",
+    "bytes": 306,
+    "compressed": 271
+  },
+  {
+    "name": "TF03_MATLAB/TF03_04_start_stop_index/TF03_index_prosthesis_segmentation_zoom00.fig",
+    "bytes": 1290284,
+    "compressed": 1103568
+  },
+  {
+    "name": "TF03_MATLAB/TF03_04_start_stop_index/TF03_index_prosthesis_segmentation_zoom00.mat",
+    "bytes": 310,
+    "compressed": 274
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_intact_seg_zoom00.mat",
+    "bytes": 15055165,
+    "compressed": 15044088
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_intact_seg_zoom10.mat",
+    "bytes": 15049039,
+    "compressed": 15047790
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_intact_seg_zoom20.mat",
+    "bytes": 14889982,
+    "compressed": 14873977
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_intact_seg_zoom30.mat",
+    "bytes": 14906886,
+    "compressed": 14903751
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_prosthesis_seg_zoom00.mat",
+    "bytes": 15066410,
+    "compressed": 15055581
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_prosthesis_seg_zoom10.mat",
+    "bytes": 15075080,
+    "compressed": 15076120
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_prosthesis_seg_zoom20.mat",
+    "bytes": 14924440,
+    "compressed": 14909108
+  },
+  {
+    "name": "TF03_MATLAB/TF03_05_segmented/TF03_STS_01_prosthesis_seg_zoom30.mat",
+    "bytes": 14938585,
+    "compressed": 14936434
+  },
+  {
+    "name": "TF03_MATLAB/TF03_06_segmentation_figures.zip",
+    "bytes": 200660512,
+    "compressed": 200894909
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/",
+    "bytes": 0,
+    "compressed": 0
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom00.csv",
+    "bytes": 12266962,
+    "compressed": 4619910
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom00_EMG_raw.csv",
+    "bytes": 8231719,
+    "compressed": 2736969
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom10.csv",
+    "bytes": 12287716,
+    "compressed": 4624433
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom10_EMG_raw.csv",
+    "bytes": 8189868,
+    "compressed": 2697413
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom20.csv",
+    "bytes": 12297810,
+    "compressed": 4626338
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom20_EMG_raw.csv",
+    "bytes": 8140845,
+    "compressed": 2655226
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom30.csv",
+    "bytes": 12306989,
+    "compressed": 4624273
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_intact_seg_zoom30_EMG_raw.csv",
+    "bytes": 8106565,
+    "compressed": 2624925
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom00.csv",
+    "bytes": 12267588,
+    "compressed": 4619313
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom00_EMG_raw.csv",
+    "bytes": 8262599,
+    "compressed": 2754991
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom10.csv",
+    "bytes": 12291600,
+    "compressed": 4628460
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom10_EMG_raw.csv",
+    "bytes": 8235033,
+    "compressed": 2724697
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom20.csv",
+    "bytes": 12295240,
+    "compressed": 4630325
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom20_EMG_raw.csv",
+    "bytes": 8184045,
+    "compressed": 2688334
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom30.csv",
+    "bytes": 12306038,
+    "compressed": 4626269
+  },
+  {
+    "name": "TF03_MATLAB/TF03_07_segmented_csv_files/TF03_STS_01_prosthesis_seg_zoom30_EMG_raw.csv",
+    "bytes": 8143701,
+    "compressed": 2646292
+  },
+  {
+    "name": "TF03_MATLAB/TF03_processing.m",
+    "bytes": 10830,
+    "compressed": 3309
+  },
+  {
+    "name": "TF03_MATLAB/TF03_subjectinfo.mat",
+    "bytes": 1057,
+    "compressed": 1062
+  }
+]
