@@ -1,5 +1,7 @@
 # 单侧膝上截肢者坐站项目
 
+提案 PDF：[最终版](proposal/Group_14_Proposal_Final.pdf) · [初稿](proposal/Group%2014_Proposal_Draft.pdf)
+
 工作题目：**Sit-to-Stand and Stand-to-Sit Biomechanics After Unilateral Transfemoral Amputation**。
 
 目前已确定研究人群和公开数据集。主问题为“两条腿分担得更平均，健侧膝就更轻松吗”，辅助分析“假肢帮得少，健侧是在多用膝还是多用髋”；起立与坐下的差异保留为次要比较。已有 TF03 单人试分析，用于确认数据读取、绘图和缺失值筛选的可行性。已讨论的全部问题及取舍见 [研究问题记录](reports/Research_Questions_and_Decisions.md)，后续可据此重新审视方向。
@@ -8,7 +10,7 @@
 
 | 目录 | 内容 |
 |---|---|
-| `proposal/` | Proposal 使用的矢量图 |
+| `proposal/` | 提案的 PDF、LaTeX 源文件和矢量图 |
 | `scripts/` | 适用于本项目目录的下载与试分析脚本 |
 | `results/pilot_TF03/` | 试分析图、汇总指标和逐次动作指标 |
 | `reports/` | 分析定义、初步发现、数据问题和结论边界 |
@@ -38,4 +40,4 @@ python scripts/analyze_pilot.py
 python scripts/analyze_pilot.py --output-dir work/reproduction_check
 ```
 
-带有组员姓名和学号的课程提案、交付压缩包、下载数据和临时文件保存在本地。
+交付压缩包、下载数据和临时文件保存在本地。
