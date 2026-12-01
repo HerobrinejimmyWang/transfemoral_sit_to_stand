@@ -4,15 +4,17 @@
 
 工作题目：**Sit-to-Stand and Stand-to-Sit Biomechanics After Unilateral Transfemoral Amputation**。
 
-目前已确定研究人群和公开数据集。主问题为“两条腿分担得更平均，健侧膝就更轻松吗”，辅助分析“假肢帮得少，健侧是在多用膝还是多用髋”；起立与坐下的差异保留为次要比较。已有 TF03 单人试分析，用于确认数据读取、绘图和缺失值筛选的可行性。已讨论的全部问题及取舍见 [研究问题记录](reports/Research_Questions_and_Decisions.md)，后续可据此重新审视方向。
+最终提案聚焦于无手支撑起立时的健侧髌腱负荷，主要分析健侧足承重比例与估计峰值拉应力的关系。分析沿用 TF03 试算，并将同一流程用于 Figshare v2 的可用受试者。早期选题和取舍保存在 [研究问题记录](reports/Research_Questions_and_Decisions.md)。
 
 ## 文件位置
 
 | 目录 | 内容 |
 |---|---|
 | `proposal/` | 提案的 PDF、LaTeX 源文件和矢量图 |
-| `scripts/` | 适用于本项目目录的下载与试分析脚本 |
+| `scripts/` | 数据下载、筛选、批处理和试分析 |
+| `paper/` | 可用 XeLaTeX 编译的报告骨架 `main.tex` |
 | `results/pilot_TF03/` | 试分析图、汇总指标和逐次动作指标 |
+| `results/data_v2_screen/` | 本地生成的九人筛选表、逐次筛选原因与合格起立指标 |
 | `reports/` | 分析定义、初步发现、数据问题和结论边界 |
 | `sources/` | Figshare 元信息和数据校验清单 |
 
@@ -22,7 +24,22 @@
 
 使用 Hunt 等（2025）的[数据论文](https://doi.org/10.1038/s41597-025-04695-5)及 [Figshare v2](https://doi.org/10.6084/m9.figshare.26282872.v2)。作者数据按 CC BY 4.0 许可使用，未改写下载的 MAT 数据。
 
-本项目的试分析使用 TF03 的部分分段文件。全体受试者分析属于后续工作。TF03 有 6 次起立和 5 次坐下；坐下仅 1 次保留有效关节动力学。体重元数据、受力单位说明和手部支撑标记仍需核查，详见试分析说明。
+九人均已列入筛选表。v2 可直接核验八人的 70 次起立，53 次通过无手支撑及健侧膝信号检查，其中 48 次（六人）可联合分析足底承重和髌腱应力。筛选规则见 [方法与锁定公式](reports/Data_v2_and_locked_methods.md)。下载脚本将 Figshare v2 文件索引写入本地 `sources/data_v2_index.json`。
+
+## 运行批处理
+
+在项目根目录使用 Python 3.11 或更新版本。
+
+```powershell
+python -m pip install -r requirements.txt
+python scripts/download_data_v2.py
+python scripts/sts_batch.py
+python -m unittest discover -s tests
+```
+
+默认下载批处理所需的文件和数据索引。加 `--full` 可将 Figshare v2 全量文件下载到本地 `data/figshare_v2/`，并按发布清单验证 MD5。全量缓存约 11.4 GB。原始数据、逐人结果、索引和临时文件均由 `.gitignore` 排除。使用 `--subjects TF03 --include-prosthesis --output-dir work/batch_TF03` 可由同一模块复现 TF03 的两种分段。`python scripts/analyze_patellar_tendon_pilot.py` 通过批处理模块复现历史髌腱试算的 CSV 和图。
+
+全量下载后，运行 `python scripts/verify_native_segments.py` 可从作者的 200 Hz 文件重算 8 Hz 滤波并核对零填充起立切片。
 
 ## 复现试分析
 

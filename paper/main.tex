@@ -1,0 +1,68 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{amsmath,booktabs}
+\usepackage[hidelinks]{hyperref}
+
+\title{Intact Patellar Tendon Loading During Sit-to-Stand\\
+After Unilateral Transfemoral Amputation}
+\author{Group 14}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+During a chair rise, limited prosthetic support can shift demand toward the intact limb. This study asks whether the intact foot's share of bilateral vertical force is associated with estimated peak intact patellar tendon stress in hand-free rises. We also examine how the timing of peak stress relates to the peak summed vertical force. The introduction will situate these outcomes in the biomechanics of asymmetric transfers and repeated tensile loading.
+
+\section{Methods}
+
+\subsection{Dataset and screening}
+
+We used version 2 of the public Hunt et al. dataset \cite{hunt,release}. We screened all nine participant records and used author-defined, unpadded intact-knee rise segments where available. The source signals were sampled at 200 Hz, low-pass filtered at 8 Hz, and interpolated by the authors to 1,001 samples per rise. We checked the published start and stop frames, phase boundaries, hand-use flags, and finiteness of the sagittal knee angle and moment. The paired analysis also requires finite bilateral vertical foot forces and positive summed vertical support throughout the rise.
+
+\subsection{Tendon model and support share}
+
+Let $\theta$ be intact knee flexion in degrees, clipped to the interval $[0,100]$ for the moment-arm function. With the author sagittal net knee moment $M_X$ in N\,m/kg and extension positive, the reference-geometry model is \cite{herzog,zheng,carroll}
+\begin{align*}
+r(\theta) &= 0.0471 + 0.000420\theta - 0.00000896\theta^2
+             + 0.0000000447\theta^3 \quad [\mathrm{m}],\\
+F_{\mathrm{PT}}(t) &= m\,\max\{M_X(t),0\}/r(\theta(t)) \quad [\mathrm{N}],\\
+\sigma_{\mathrm{PT}}(t) &= F_{\mathrm{PT}}(t)/A \quad [\mathrm{MPa}], \qquad
+A=120\ \mathrm{mm}^2.
+\end{align*}
+The primary conversion uses the MAT metadata mass $m$ in kg. Sensitivities use the data-descriptor mass, 90 and 150 mm$^2$ cross-sectional areas, a fixed 50 mm moment arm, and mass-normalized tendon force. We integrate the intact foot's fraction of the summed vertical foot forces over elapsed time and divide by rise duration. Both peaks are the global maxima within the window. We use the first sample when values tie and define the time lag as stress-peak time minus force-peak time.
+
+\subsection{Analysis plan}
+
+The primary comparison relates participant means of whole-rise intact support share and peak stress with Spearman's rank correlation. The secondary comparison uses support share at peak summed foot force. Show individual rises alongside participant means. Report leave-one-participant-out sensitivity, peak timing, and the signed lag. Treat the cohort estimates as exploratory because only six participants contributed verified paired data.
+
+\section{Results}
+
+\subsection{Screening and pilot reproduction}
+
+The author files allowed trial-level screening of 70 rises from eight participants. Fifty-three passed the hand-use and knee-signal checks. Of those, five had a nonpositive summed foot force at one or more samples, leaving 48 paired rises from six participants. The public release has one missing unpadded processed file and one discrepancy between the released hand-use flags and the paper's tabulated count.
+
+The unified batch reproduced the six TF03 pilot rises. Mean peak stress was $28.42\pm0.72$ MPa (sample SD) and mean intact foot-force share was 82.43\%. Insert the participant-level scatter plot, correlation estimates and sensitivity results after review.
+
+\section{Discussion}
+
+Interpret the support-share association and timing results after the participant-level analysis. Discuss how reference cross-sectional area, moment arm, body mass, co-contraction, exclusion of rises with invalid support ratios, and incomplete coverage affect interpretation. Estimated stress characterizes per-rise tensile loading. Fatigue damage or lifetime would require repeated-exposure and tissue-property data.
+
+\section{Conclusion}
+
+Summarize the observed association and its sensitivity once the cohort results have been reviewed.
+
+\begin{thebibliography}{9}
+\bibitem{hunt} Hunt GR, Gabert L, Hansen C, Foreman KB, Lenzi T. Open dataset of kinetics, kinematics, and electromyography of above-knee amputees during stand-up and sit-down. \emph{Scientific Data}. 2025;12:433. \href{https://doi.org/10.1038/s41597-025-04695-5}{doi:10.1038/s41597-025-04695-5}.
+\bibitem{release} Hunt GR, et al. Transfemoral amputees stand-up and sit-down with their prescribed microprocessor prostheses. Figshare, version 2. \href{https://doi.org/10.6084/m9.figshare.26282872.v2}{doi:10.6084/m9.figshare.26282872.v2}.
+\bibitem{herzog} Herzog W, Read LJ. Lines of action and moment arms of the major force-carrying structures crossing the human knee joint. \emph{Journal of Anatomy}. 1993;182:213--230. \href{https://pubmed.ncbi.nlm.nih.gov/8376196/}{PMID:8376196}.
+\bibitem{zheng} Zheng N, Fleisig GS, Escamilla RF, Barrentine SW. An analytical model of the knee for estimation of internal forces during exercise. \emph{Journal of Biomechanics}. 1998;31:963--967. Table~1. \href{https://doi.org/10.1016/S0021-9290(98)00056-6}{doi:10.1016/S0021-9290(98)00056-6}.
+\bibitem{carroll} Carroll CC, et al. Influence of aging on the in vivo properties of human patellar tendon. \emph{Journal of Applied Physiology}. 2008;105:1907--1915. \href{https://doi.org/10.1152/japplphysiol.00059.2008}{doi:10.1152/japplphysiol.00059.2008}.
+\end{thebibliography}
+
+\end{document}
