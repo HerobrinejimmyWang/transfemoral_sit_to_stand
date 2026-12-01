@@ -1,0 +1,68 @@
+% !TeX program = xelatex
+% Standalone source: compile twice with XeLaTeX.
+% 12 PDF-point Times New Roman; 18-point baseline throughout body/references.
+% One-page proposal, followed by references. Figure data: TF03 pilot only.
+\documentclass[12pt,a4paper]{article}
+\usepackage{fix-cm}
+\usepackage[left=45bp,right=45bp,top=30bp,bottom=38bp]{geometry}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\urlstyle{same}
+\hypersetup{pdftitle={Sit-to-Stand and Stand-to-Sit Biomechanics After Unilateral Transfemoral Amputation},pdfauthor={Group 14}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\heading}[1]{\par\vspace{4bp}\noindent\textbf{#1}\par\nobreak}
+\newcommand{\refitem}[2]{\noindent\hangindent=19bp\hangafter=1 #1.\ #2\par\vspace{6bp}}
+
+\begin{document}
+\fontsize{12bp}{18bp}\selectfont
+{\centering
+{\fontsize{16bp}{20bp}\selectfont\bfseries
+Sit-to-Stand and Stand-to-Sit Biomechanics\\
+After Unilateral Transfemoral Amputation\par}
+\vspace{5bp}
+Group 14\par
+}
+
+\heading{Background}
+Chair transfers are essential daily activities [1]. After unilateral transfemoral amputation, limited prosthetic contribution can shift mechanical demands toward the intact limb [2]. Studies of prosthetic assistance highlight symmetry and joint demand [3--5]. Our primary question is whether more even support is accompanied by lower intact-knee demand beyond the load it carries. We will also quantify how much knee extension moment the prosthesis would need to supply for balanced support.
+
+\heading{Methodology}
+We will screen all nine participants of the public dataset [6]. For unassisted rises, support asymmetry will be the mean absolute deviation of the intact-side vertical foot-force share from 50\%. We will extract peak sagittal-plane intact-knee extension moment and integrate positive knee power to obtain the work the intact limb performs per transfer [7]. Knee moment scales with the load the intact limb carries, so we normalize peak moment to that limb's mean vertical force. We then compute the knee extension moment the prosthesis would need for equal support between the feet, from the missing vertical force and the knee-to-foot moment arm given by the recorded knee angle, fit a linear extension spring to that requirement, and validate the estimator on the intact side. Hand-assisted trials will be excluded from kinetics after unit, segmentation, and missing-value checks. Participant means will support a Spearman correlation between asymmetry and load-normalized peak moment [8], and sitting will be analysed identically. TF03 confirms feasibility: six rises yield 82.4\% mean intact support share (Figure~1); one of five sitting repetitions retains valid kinetics.
+
+\heading{Anticipated Results}
+We hypothesize that lower support asymmetry will accompany lower load-normalized intact-knee moment, so that demand falls beyond the fall in transmitted load. We further expect the required prosthetic knee moment to exceed several times what a passive knee supplies, with the largest residual after spring fitting in the most asymmetric participants.
+
+\heading{Importance}
+The required knee moment and energy per transfer specify what a knee unit must supply, and the residual after passive assistance indicates when powered assistance is needed. The same numbers tell rehabilitation teams how far support can be balanced with a given prosthesis.
+
+\par\vspace{3bp}
+\noindent\includegraphics[width=\linewidth]{pilot_figure.pdf}\par
+\noindent Figure 1. TF03, one participant: mean ± SD over six rises, intact-side segmentation, no padding; feasibility only. Support share is the intact foot's fraction of summed bilateral force, excluding chair and hand support.
+
+\clearpage
+\thispagestyle{plain}
+\textbf{References}\par
+Background/rationale: 1--5. Methods: 6--8.\par\vspace{8bp}
+
+\refitem{1}{Schenkman M, Berger RA, Riley PO, Mann RW, Hodge WA. Whole-body movements during rising to standing from sitting. \textit{Physical Therapy}. 1990;70(10):638--648. \url{https://doi.org/10.1093/ptj/70.10.638}}
+
+\refitem{2}{Highsmith MJ, Kahle JT, Carey SL, et al. Kinetic asymmetry in transfemoral amputees while performing sit to stand and stand to sit movements. \textit{Gait \& Posture}. 2011;34(1):86--91. \url{https://doi.org/10.1016/j.gaitpost.2011.03.018}}
+
+\refitem{3}{Hunt GR, Hood S, Gabert L, Lenzi T. Effect of increasing assistance from a powered prosthesis on weight-bearing symmetry, effort, and speed during stand-up in individuals with above-knee amputation. \textit{IEEE Transactions on Neural Systems and Rehabilitation Engineering}. 2023;31:11--21. \url{https://doi.org/10.1109/TNSRE.2022.3214806}}
+
+\refitem{4}{Hunt GR, Hood S, Gabert L, Lenzi T. Can a powered knee-ankle prosthesis improve weight-bearing symmetry during stand-to-sit transitions in individuals with above-knee amputations? \textit{Journal of NeuroEngineering and Rehabilitation}. 2023;20:58. \url{https://doi.org/10.1186/s12984-023-01177-w}}
+
+\refitem{5}{Thomsen-Freitas PB, Stoneback JW, Tracy JB, et al. Altered cumulative joint moments and increased joint moment symmetry during sit-to-stand transitions for transfemoral bone-anchored limb users: A case series. \textit{Clinical Biomechanics}. 2025;124:106476. \url{https://doi.org/10.1016/j.clinbiomech.2025.106476}}
+
+\refitem{6}{Hunt GR, Gabert L, Hansen C, Foreman KB, Lenzi T. Open dataset of kinetics, kinematics, and electromyography of above-knee amputees during stand-up and sit-down. \textit{Scientific Data}. 2025;12:433. \url{https://doi.org/10.1038/s41597-025-04695-5}. Dataset, version 2: \url{https://doi.org/10.6084/m9.figshare.26282872.v2}.}
+
+\refitem{7}{Winter DA. \textit{Biomechanics and Motor Control of Human Movement}. 4th ed. Hoboken, NJ: Wiley; 2009. \url{https://doi.org/10.1002/9780470549148}}
+
+\refitem{8}{Bland JM, Altman DG. Calculating correlation coefficients with repeated observations: Part 2---correlation between subjects. \textit{BMJ}. 1995;310:633. \url{https://doi.org/10.1136/bmj.310.6980.633}}
+\end{document}
