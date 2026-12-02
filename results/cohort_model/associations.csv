@@ -1,0 +1,17 @@
+comparison,sample,participants,spearman_rho,share_model_rmse_mpa,mean_only_rmse_mpa
+whole_rise,all,6,0.4285714285714286,7.305443123339026,6.844161895309375
+whole_rise,omit_TF01,5,0.39999999999999997,,
+whole_rise,omit_TF02,5,0.9999999999999999,,
+whole_rise,omit_TF03,5,0.0,,
+whole_rise,omit_TF04,5,0.39999999999999997,,
+whole_rise,omit_TF07,5,0.39999999999999997,,
+whole_rise,omit_TF09,5,0.39999999999999997,,
+whole_rise,omit_absolute_moment_exports,4,1.0,,
+at_total_force_peak,all,6,-0.08571428571428573,17.708010266793604,6.844161895309375
+at_total_force_peak,omit_TF01,5,-0.09999999999999999,,
+at_total_force_peak,omit_TF02,5,0.6,,
+at_total_force_peak,omit_TF03,5,-0.39999999999999997,,
+at_total_force_peak,omit_TF04,5,-0.09999999999999999,,
+at_total_force_peak,omit_TF07,5,-0.09999999999999999,,
+at_total_force_peak,omit_TF09,5,-0.39999999999999997,,
+at_total_force_peak,omit_absolute_moment_exports,4,0.7999999999999999,,

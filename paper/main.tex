@@ -27,19 +27,19 @@ We used version 2 of the public Hunt et al. dataset \cite{hunt,release}. We scre
 
 \subsection{Tendon model and support share}
 
-Let $\theta$ be intact knee flexion in degrees, clipped to the interval $[0,100]$ for the moment-arm function. With the author sagittal net knee moment $M_X$ in N\,m/kg and extension positive, the reference-geometry model is \cite{herzog,zheng,carroll}
+Let $\theta$ be intact knee flexion in degrees, clipped to the interval $[0,100]$ for the moment-arm function. With the absolute intact sagittal net knee moment $M_X$ in N\,m and extension positive, the reference-geometry model is \cite{herzog,zheng,carroll}
 \begin{align*}
 r(\theta) &= 0.0471 + 0.000420\theta - 0.00000896\theta^2
              + 0.0000000447\theta^3 \quad [\mathrm{m}],\\
-F_{\mathrm{PT}}(t) &= m\,\max\{M_X(t),0\}/r(\theta(t)) \quad [\mathrm{N}],\\
+F_{\mathrm{PT}}(t) &= \max\{M_X(t),0\}/r(\theta(t)) \quad [\mathrm{N}],\\
 \sigma_{\mathrm{PT}}(t) &= F_{\mathrm{PT}}(t)/A \quad [\mathrm{MPa}], \qquad
 A=120\ \mathrm{mm}^2.
 \end{align*}
-The primary conversion uses the MAT metadata mass $m$ in kg. Sensitivities use the data-descriptor mass, 90 and 150 mm$^2$ cross-sectional areas, a fixed 50 mm moment arm, and mass-normalized tendon force. We integrate the intact foot's fraction of the summed vertical foot forces over elapsed time and divide by rise duration. Both peaks are the global maxima within the window. We use the first sample when values tie and define the time lag as stress-peak time minus force-peak time.
+We converted mass-normalized moments using the MAT metadata mass. We treated the TF01 and TF02 knee moments as absolute based on a release-unit audit. Their summed vertical forces matched the independent force-plate export in N. Their median ratios of sagittal moment times angular velocity to published knee power were close to their masses in kg, while the ratios for the other exports were near unity. Sensitivities use the data-descriptor mass where the moment needs conversion, 90 and 150 mm$^2$ cross-sectional areas, a fixed 50 mm moment arm, and mass-normalized tendon force. We integrate the intact foot's fraction of the summed vertical foot forces over elapsed time and divide by rise duration. Both peaks are the global maxima within the window. We use the first sample when values tie and define the time lag as stress-peak time minus force-peak time.
 
 \subsection{Analysis plan}
 
-The primary comparison relates participant means of whole-rise intact support share and peak stress with Spearman's rank correlation. The secondary comparison uses support share at peak summed foot force. Show individual rises alongside participant means. Report leave-one-participant-out sensitivity, peak timing, and the signed lag. Treat the cohort estimates as exploratory because only six participants contributed verified paired data.
+The primary comparison relates participant means of whole-rise intact support share and peak stress with Spearman's rank correlation. The secondary comparison uses support share at peak summed foot force. We recalculate each correlation when leaving out one participant and additionally evaluate the subset with consistently mass-normalized knee moments. To explore prediction from support share alone, we fit a separate line for each share metric, omitting one participant at a time. We compare held-out RMSE to predictions from the training participants' mean stress. The cohort estimates are exploratory because only six participants contribute verified paired data.
 
 \section{Results}
 
@@ -47,15 +47,21 @@ The primary comparison relates participant means of whole-rise intact support sh
 
 The author files allowed trial-level screening of 70 rises from eight participants. Fifty-three passed the hand-use and knee-signal checks. Of those, five had a nonpositive summed foot force at one or more samples, leaving 48 paired rises from six participants. The public release has one missing unpadded processed file and one discrepancy between the released hand-use flags and the paper's tabulated count.
 
-The unified batch reproduced the six TF03 pilot rises. Mean peak stress was $28.42\pm0.72$ MPa (sample SD) and mean intact foot-force share was 82.43\%. Insert the participant-level scatter plot, correlation estimates and sensitivity results after review.
+The unified batch reproduced the six TF03 pilot rises. Mean peak stress was $28.42\pm0.72$ MPa (sample SD) and mean intact foot-force share was 82.43\%.
+
+\subsection{Participant-level support share and estimated loading}
+
+Whole-rise share gave a Spearman $\rho$ of 0.43 (leave-one-participant-out range 0.00 to 1.00). Share at the peak summed foot force gave a $\rho$ of $-0.09$ (range $-0.40$ to 0.60). In the four-participant subset with mass-normalized exports, the corresponding correlations were 1.00 and 0.80. The held-out RMSEs for the two share-only models were 7.31 and 17.71 MPa, respectively. The mean-only baseline RMSE was 6.84 MPa. The median per-rise stress-minus-force peak lag was 6.5 ms, with a range of $-100.0$ to 143.9 ms.
+
+Using a shared area of 90 or 150 mm$^2$ changed the mean of the six participant stress means from 20.12 MPa to 26.83 or 16.10 MPa, respectively. The same area change preserved participant ranks, as did the fixed 50 mm moment arm and the alternative mass conversion. Mass-normalized tendon force changed participant ranks (rank correlation with reference stress 0.83).
 
 \section{Discussion}
 
-Interpret the support-share association and timing results after the participant-level analysis. Discuss how reference cross-sectional area, moment arm, body mass, co-contraction, exclusion of rises with invalid support ratios, and incomplete coverage affect interpretation. Estimated stress characterizes per-rise tensile loading. Fatigue damage or lifetime would require repeated-exposure and tissue-property data.
+TF02 and TF03 averaged similar whole-rise shares (82.27\% and 82.43\%) but different estimated peak stresses (12.28 and 28.42 MPa). The knee extension moments at those stress peaks averaged 68.8 and 153.9 N\,m, while the corresponding reference moment arms averaged 46.7 and 45.1 mm. Within this model, the difference in knee extension moment accounts for most of their stress difference. The results depend on the six participants and the unit interpretation for two of them. The model also uses reference geometry and omits antagonist co-contraction. Fatigue damage or lifetime would require repeated-exposure and tissue-property data.
 
 \section{Conclusion}
 
-Summarize the observed association and its sensitivity once the cohort results have been reviewed.
+Whole-rise intact-foot share had a positive but participant-sensitive rank association with estimated peak tendon stress. The share-only models performed worse than the training-mean baseline in held-out participants. For these rises, interpreting tendon loading requires the knee moment and the model's tendon geometry.
 
 \begin{thebibliography}{9}
 \bibitem{hunt} Hunt GR, Gabert L, Hansen C, Foreman KB, Lenzi T. Open dataset of kinetics, kinematics, and electromyography of above-knee amputees during stand-up and sit-down. \emph{Scientific Data}. 2025;12:433. \href{https://doi.org/10.1038/s41597-025-04695-5}{doi:10.1038/s41597-025-04695-5}.

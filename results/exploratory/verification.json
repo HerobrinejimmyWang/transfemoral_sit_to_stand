@@ -1,0 +1,23 @@
+{
+  "locked_model": "reference-patellar-tendon-v2",
+  "released_rises": 70,
+  "knee_eligible_rises": 53,
+  "paired_rises": 48,
+  "paired_participants": 6,
+  "max_absolute_difference_vs_archived_rise_metrics": {
+    "mean_intact_foot_force_share_pct": 1.4210854715202004e-14,
+    "share_at_total_foot_force_peak_pct": 1.4210854715202004e-14,
+    "peak_stress_mpa": 1.0658141036401503e-14,
+    "stress_minus_force_peak_ms": 0.0,
+    "peak_tendon_force_n": 9.094947017729282e-13
+  },
+  "participant_means_and_locked_prediction_reproduced": true,
+  "unit_audit_archives": 8,
+  "geometry_audit_participants": [
+    "TF02",
+    "TF03"
+  ],
+  "csa_independent_endpoint_assignments": 64,
+  "csa_robust_pairs": 3,
+  "csa_reversible_pairs": 12
+}

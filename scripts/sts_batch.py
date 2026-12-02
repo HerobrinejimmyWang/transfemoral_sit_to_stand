@@ -14,10 +14,12 @@ from scipy.io import loadmat
 ROOT = Path(__file__).resolve().parents[1]
 SUBJECTS = tuple(f"TF{i:02}" for i in range(1, 10))
 DOI = "10.6084/m9.figshare.26282872.v2"
-MODEL = "reference-patellar-tendon-v1"
+MODEL = "reference-patellar-tendon-v2"
 N_POINTS = 1001
 SOURCE_HZ = 200
 REFERENCE_AREA_MM2 = 120.0
+# The v2 exports for these participants contain absolute knee moments.
+ABSOLUTE_MOMENT_SUBJECTS = frozenset(("TF01", "TF02"))
 PAPER_MASSES_KG = dict(zip(SUBJECTS, (102.27, 58.64, 88.64, 68.18, 99.8, 77.27, 59.09, 90.45, 65.14)))
 # Hunt et al., Table 3, stand-up rows. These are documentary counts for comparison.
 PAPER_RISES = dict(zip(SUBJECTS, (8, 10, 6, 9, 9, 8, 10, 8, 10)))
@@ -84,6 +86,11 @@ def screen_segment(data, subject, segmentation):
     if not np.isfinite(mass) or mass <= 0:
         raise ValueError(f"Invalid author processing mass for {subject}")
     paper_mass = PAPER_MASSES_KG[subject]
+    absolute_moment = subject in ABSOLUTE_MOMENT_SUBJECTS
+    moment_unit = "N m" if absolute_moment else "N m/kg"
+    normalized_moment = moment / mass if absolute_moment else moment
+    # An already absolute moment is independent of the body-mass conversion.
+    paper_mass_scale = 1.0 if absolute_moment else paper_mass / mass
 
     audit, metrics = [], []
     for i, clock in enumerate(time.T):
@@ -120,7 +127,7 @@ def screen_segment(data, subject, segmentation):
         if failed:
             continue
         flexion = angle[:, i]
-        sagittal_moment = moment[:, i]
+        sagittal_moment = normalized_moment[:, i]
         share = 100 * fi[:, i] / total
         early_end = 0.30 * t[-1]
         early_time = np.r_[t[t < early_end], early_end]
@@ -134,6 +141,7 @@ def screen_segment(data, subject, segmentation):
         metrics.append({
             "subject": subject, "segmentation": segmentation, "repetition": repetition,
             "mass_kg": mass, "paper_mass_kg": paper_mass, "duration_s": t[-1],
+            "source_knee_moment_unit": moment_unit,
             "mean_intact_foot_force_share_pct": np.trapezoid(share, t) / t[-1],
             "early_intact_foot_force_share_pct": np.trapezoid(np.interp(early_time, t, share), early_time) / early_end,
             "share_at_total_foot_force_peak_pct": share[grf_peak],
@@ -142,11 +150,12 @@ def screen_segment(data, subject, segmentation):
             "stress_peak_minus_total_foot_force_peak_s": t[stress_peak] - t[grf_peak],
             "peak_stress_mpa": stress[stress_peak], "peak_force_n": peak_force,
             "peak_force_n_kg": force_n_kg[stress_peak],
-            "peak_with_paper_mass_mpa": stress[stress_peak] * paper_mass / mass,
+            "peak_with_paper_mass_mpa": stress[stress_peak] * paper_mass_scale,
             **{f"peak_with_{area}_mm2_mpa": peak_force / area for area in (90, 100, 140, 150)},
             "peak_with_constant_50_mm_arm_mpa": np.maximum(sagittal_moment, 0).max() * mass / 0.05 / REFERENCE_AREA_MM2,
             "peak_phase_pct": phase[stress_peak], "peak_source_time_s": clock[stress_peak],
             "peak_flexion_deg": flexion[stress_peak], "peak_moment_arm_mm": arm_m[stress_peak] * 1000,
+            "knee_extension_moment_at_stress_peak_nm": sagittal_moment[stress_peak] * mass,
             "peak_intact_knee_extension_moment_nm_kg": sagittal_moment.max(),
             "intact_knee_rom_deg": np.ptp(flexion),
             "prosthesis_knee_rom_deg": np.ptp(prosthesis_angle[:, i]) if np.isfinite(prosthesis_angle[:, i]).all() else None,
@@ -217,6 +226,7 @@ def run(data_dir, output_dir, subjects=SUBJECTS, include_prosthesis=False):
     write_csv(output_dir / "rise_screen.csv", audit)
     write_csv(output_dir / "rise_metrics.csv", metrics)
     manifest = {"doi": DOI, "model": MODEL, "reference_csa_mm2": REFERENCE_AREA_MM2,
+                "absolute_moment_subjects": sorted(ABSOLUTE_MOMENT_SUBJECTS),
                 "native_frame_rate_hz": SOURCE_HZ, "interpolated_points_per_rise": N_POINTS,
                 "filter_provenance": filtering, "participants": participants}
     (output_dir / "screen.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")

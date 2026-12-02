@@ -1,0 +1,3 @@
+subject,clock_frames,fp2_contact_frames_checked,toe_minus_heel_lab_x_m,fp2_grf_rmse_x_n,fp2_grf_rmse_y_n,fp2_grf_rmse_z_n,fp2_cop_rmse_x_m,fp2_cop_rmse_y_m,fp2_cop_rmse_z_m
+TF02,20924,15325,0.23587999999999998,0.0,0.0,0.0,0.0,0.0,0.0
+TF03,19488,12311,0.27934,0.002642822676685713,0.002588721322687565,0.002605709554418664,0.0,0.0,0.0

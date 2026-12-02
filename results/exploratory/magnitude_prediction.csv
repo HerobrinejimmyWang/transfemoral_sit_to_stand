@@ -1,0 +1,5 @@
+sample,exposure,rises,participants,spearman_rho,lopo_linear_rmse_mpa,lopo_training_mean_rmse_mpa
+matched_paired,mean_intact_foot_force_share_pct,48,6,0.4285714285714286,7.305443123339025,6.844161895309375
+matched_paired,share_at_total_foot_force_peak_pct,48,6,-0.08571428571428573,17.708010266793604,6.844161895309375
+matched_paired,intact_impulse_share_pct,48,6,0.14285714285714288,7.316442533717604,6.844161895309375
+all_knee_eligible,intact_impulse_share_pct,53,6,0.14285714285714288,7.414017362273342,6.848916599162809

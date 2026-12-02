@@ -1,0 +1,12 @@
+{
+  "tendon_model": "reference-patellar-tendon-v2",
+  "reference_area_mm2": 120.0,
+  "rises": 48,
+  "participants": 6,
+  "stress_peak_minus_total_force_peak_ms": {
+    "median": 6.524999999999892,
+    "min": -99.95999999999938,
+    "max": 143.84999999999337,
+    "stress_peak_after": 29
+  }
+}
